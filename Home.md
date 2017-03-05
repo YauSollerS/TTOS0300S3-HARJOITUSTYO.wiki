@@ -1,0 +1,1 @@
+Welcome to the TTOS0300S3-HARJOITUSTYO wiki!
