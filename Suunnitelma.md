@@ -1,7 +1,7 @@
 ## Työnjako
 
-Yauheni Baikou (interface, koodi)
-Roope Melasniemi (interface, koodi)
+* Yauheni Baikou (interface, koodi)
+* Roope Melasniemi (interface, koodi)
 
 ## Aikataulu
 
