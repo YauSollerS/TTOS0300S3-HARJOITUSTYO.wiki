@@ -11,7 +11,7 @@ FOOD MASTER EXTREME EDITION on ohjelma joka toimii fitness avustajaksi. Se autta
 * Oman strategia valinta (Massan pudotus, massan kasvattaminen, lihasmassan kasvattaminen)
 * Ohjelma laskee kaloreita päivässä käyttäjälle
 * Ruoan lisäminen (Aamiainen, Lounas, Päivällinen, Väliruokat). Ohjelma laskee mitä käyttäjä syö ja tulostaa kuinka paljon pitää syödä vielä.
-* Liikunta lisäminen (Laji ja Aika). Harjoitukset vähentävät syönyt kaloreita.
+* Liikunta lisäminen (Laji ja Aika). Liikunnalliset harjoitteet laskevat syötyjen kalorien määrää.
 * Tiedot ruosta ja liikunnasta MySql-tietokannasta
 
 
