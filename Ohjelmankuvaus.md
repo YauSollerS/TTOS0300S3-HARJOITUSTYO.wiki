@@ -3,7 +3,7 @@
 
 ## Kuvaus
 
-FOOD MASTER EXTREME EDITION on ohjelma joka toimii fitness avustajaksi. Se auttaa hallitsemaan omaa painoa ja urheilua tuloksia käyttämällä TOTAL ruoan valvonta päivässä. 
+FOOD MASTER EXTREME EDITION on ohjelma joka toimii fitness avustajaksi. Se auttaa hallitsemaan omaa painoa ja urheilun tuloksia valvomalla kaikkea ruuan syömistä.
 
 ## Ominaisuudet
 
