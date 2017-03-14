@@ -34,4 +34,4 @@ FOOD MASTER EXTREME EDITION on ohjelma joka toimii fitness avustajaksi. Se autta
 
 ![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/MockUp_2.4.jpg?raw=true)
 
-![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/MockUp_2.5.jpg?raw=true)
+![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/MockUp_2.6.jpg?raw=true)
