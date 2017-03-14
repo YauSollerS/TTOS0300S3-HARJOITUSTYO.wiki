@@ -18,3 +18,13 @@ FOOD MASTER EXTREME EDITION on ohjelma joka toimii fitness avustajaksi. Se autta
 ## MockUp 
 
 ![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/MainMockUp.jpg?raw=true)
+
+
+
+
+# SHOP MASTER EXTREME EDITION
+
+## MockUp 
+
+![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/MockUp_2.1.jpg?raw=true)
+
