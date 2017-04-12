@@ -15,4 +15,4 @@
 
 * C#
 * WPF
-* MySql
+* JSON
