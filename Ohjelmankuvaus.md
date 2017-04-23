@@ -27,13 +27,17 @@ Sovelluksemme idea on myyntityökalu pääasiassa yrityksille. Sovelluksel-la vo
 ## Rakennekaavio
 
 Haluamme tehdä meidän ohjelman mvvm (model view viewmodel) tek-niikkaa käyttäen. 
+
 4 Model luokkaa: asiakas, liiketoimi, tuote ja tuottajat. Nämä luokat sisäl-tävät eri ominaisuuksia, jotka näkyvät tarkemmin alla olevassa kuvassa.
+![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/Models.PNG?raw=true)
+
 
 6 Viewmodel luokkaa: tuotteet, tuottajat, myynti, ostoskori, kassa ja his-toria.
+
 5 View luokkaa: historia, tuotteet, tuottajat, myynti ja kassa.
+
 JSON- luokka, joka ohjaa meidän tallennusta ja lukemista tiedostosta. 
-
-
+![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/JSON.PNG?raw=true)
 
 
 
