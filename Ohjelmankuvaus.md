@@ -41,6 +41,9 @@ JSON- luokka, joka ohjaa meidän tallennusta ja lukemista tiedostosta.
 
 ## Aikataulu ja työnjako
 
+* Yauheni Baikou (interface, koodi)
+* Roope Melasniemi (interface, koodi)
+
 ![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/Tyojako.PNG?raw=true)
 
 
