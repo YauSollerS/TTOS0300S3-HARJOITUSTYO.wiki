@@ -39,6 +39,9 @@ Haluamme tehdä meidän ohjelman mvvm (model view viewmodel) tek-niikkaa käytt�
 JSON- luokka, joka ohjaa meidän tallennusta ja lukemista tiedostosta. 
 ![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/JSON.PNG?raw=true)
 
+## Aikataulu ja työnjako
+
+![](https://github.com/YauSollerS/TTOS0300S3-HARJOITUSTYO/blob/master/Tyojako.PNG?raw=true)
 
 
 ## MockUp 
